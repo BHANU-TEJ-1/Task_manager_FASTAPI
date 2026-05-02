@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+vir/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# Alembic (keep migrations, ignore cache)
+migrations/__pycache__/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Pytest / coverage (if used later)
+.pytest_cache/
+.coverage
+htmlcov/
